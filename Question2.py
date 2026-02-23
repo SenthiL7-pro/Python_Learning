@@ -1,0 +1,6 @@
+Name=input()
+Age=int(input())
+Address=input()
+print("My Name is:",Name)
+print("My Age is:",Age)
+print("My Address is:", Address)
